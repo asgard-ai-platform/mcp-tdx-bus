@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "tdx-bus": {
+      "command": "python3",
+      "args": ["mcp_server.py"],
+      "cwd": ".",
+      "env": {
+        "TDX_CLIENT_ID": "${TDX_CLIENT_ID}",
+        "TDX_CLIENT_SECRET": "${TDX_CLIENT_SECRET}"
+      }
+    }
+  }
+}
