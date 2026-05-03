@@ -83,7 +83,7 @@ def get_headers():
     token = get_access_token()
     return {
         "Authorization": f"Bearer {token}",
-        "Accept-Encoding": "br,gzip",
+        "Accept-Encoding": "gzip, deflate",
     }
 
 
