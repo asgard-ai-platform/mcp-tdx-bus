@@ -34,7 +34,7 @@ Part of the [Asgard AI Platform](https://github.com/asgard-ai-platform) open-sou
 ### Install
 
 ```bash
-pip install git+https://github.com/asgard-ai-platform/mcp-tdx-bus.git
+pip install mcp-tdx-bus
 ```
 
 Or clone and install locally:
@@ -82,7 +82,7 @@ Add to your `claude_desktop_config.json`:
   "mcpServers": {
     "tdx-bus": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/asgard-ai-platform/mcp-tdx-bus.git", "mcp-tdx-bus"],
+      "args": ["mcp-tdx-bus"],
       "env": {
         "TDX_CLIENT_ID": "your_client_id",
         "TDX_CLIENT_SECRET": "your_client_secret"
