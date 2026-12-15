@@ -26,7 +26,7 @@
 ### 安裝
 
 ```bash
-pip install git+https://github.com/asgard-ai-platform/mcp-tdx-bus.git
+pip install mcp-tdx-bus
 ```
 
 或 clone 後在本機安裝：
@@ -74,7 +74,7 @@ claude mcp add --transport stdio tdx-bus -e TDX_CLIENT_ID=your_client_id -e TDX_
   "mcpServers": {
     "tdx-bus": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/asgard-ai-platform/mcp-tdx-bus.git", "mcp-tdx-bus"],
+      "args": ["mcp-tdx-bus"],
       "env": {
         "TDX_CLIENT_ID": "your_client_id",
         "TDX_CLIENT_SECRET": "your_client_secret"
